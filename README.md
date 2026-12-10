@@ -1,49 +1,13 @@
-<div align="center">
+<p align="center">
+  <img src="./hero.svg" width="100%" alt="Noche de luna llena: un gato mira la luna junto a una taza de café humeante y un libro abierto. A la izquierda, «Max» y el verso: De día construyo sistemas. De noche, la luna me dicta versos.">
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Max+%F0%9F%91%8B;Full-Stack+Developer;Digital+Strategist;Building+things+that+matter" alt="Typing SVG" />
+<p align="center">
+  <img src="./impacto.svg" width="100%" alt="Lo que hemos resuelto: chats contestados a mano pasaron a un agente de IA que responde y agenda (82 conversaciones de prueba); agenda y cobros en hojas sueltas pasaron a un CRM para todo el equipo (450 pruebas en verde); anuncios sin citas pagadas ahora miden costo por cita (1 fuga encontrada); pantallas confusas ahora probadas por rol (156 pantallas auditadas).">
+</p>
 
-<br/>
+<p align="center">
+  <img src="./libro.svg" width="100%" alt="Un libro abierto con una pluma bajo las fases de la luna, que se iluminan una tras otra; en la página se escribe sola la frase: Escribo lo que el código no dice.">
+</p>
 
-![México](https://img.shields.io/badge/🇲🇽-México-green?style=flat-square)
-![Status](https://img.shields.io/badge/status-building%20something%20cool-blue?style=flat-square)
-![Coffee](https://img.shields.io/badge/fueled%20by-coffee%20☕-brown?style=flat-square)
-
-</div>
-
----
-
-```js
-const max = {
-  stack:    ["React", "Node.js", "JavaScript", "HTML/CSS"],
-  focus:    ["SEO", "UX", "Performance", "Automation"],
-  country:  "México 🇲🇽",
-  belief:   "Less code, more impact."
-}
-```
-
----
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-<br/>
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maxtwt15&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/maxtwt15)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maxtwt15&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/maxtwt15)
-
-</div>
-
----
-
-<div align="center">
-
-*"The best code is the one nobody notices — because it just works."*
-
-</div>
+<p align="center"><sub>☕ hecho de noche en México</sub></p>
